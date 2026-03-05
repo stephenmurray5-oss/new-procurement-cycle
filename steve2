@@ -1,0 +1,60 @@
+# Interactive Procurement Cycle (CIPS 13‑Step Model)
+
+This repository hosts an **interactive, circular, clickable procurement cycle diagram** based on the CIPS 13‑step strategic sourcing and procurement model.
+
+It is designed for:
+- Training slides  
+- Procurement team learning  
+- NHS and public‑sector commercial teams  
+- PowerPoint embedding  
+- SharePoint / Teams pages  
+- Web hosting  
+
+---
+
+## 🔗 Live Version (GitHub Pages)
+
+Once GitHub Pages is enabled, access the interactive version here:
+
+**https://stephenmurray5-oss.github.io/procurement-cycle/procurement-cycle.html**
+
+This link can be embedded directly into:
+- PowerPoint (**Web Viewer Add‑in**)
+- SharePoint
+- Teams
+- Moodle / Learning Systems
+- Internal web pages
+
+---
+
+## 📄 File Overview
+
+| File | Purpose |
+|------|---------|
+| `procurement-cycle.html` | The full interactive circular diagram with click‑to‑reveal functionality. |
+| `README.md` | Documentation, usage instructions, and deployment guidance. |
+
+---
+
+## 🚀 How to Deploy (GitHub Pages)
+
+1. Go to **Settings** → **Pages**  
+2. Under **Build and Deployment**, choose:  
+   - **Branch:** `main`  
+   - **Folder:** `/ (root)`  
+3. Click **Save**  
+4. Your site will go live within ~30 seconds.
+
+---
+
+## 🧩 Embedding in PowerPoint
+
+To embed this interactive tool in PowerPoint:
+
+1. Open PowerPoint  
+2. Insert → **Get Add‑ins**  
+3. Search for:  
+   - **Web Viewer**, OR  
+   - **Web Browser**, OR  
+   - **Iframe Web Add‑in**  
+4. Insert and paste this URL:
